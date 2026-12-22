@@ -1,0 +1,41 @@
+{
+  "tools": [
+    {
+      "id": "ponytail",
+      "marketplace": "ponytail",
+      "repo": "DietrichGebert/ponytail",
+      "plugins": ["ponytail@ponytail"]
+    },
+    {
+      "id": "graphify",
+      "marketplace": "graphify",
+      "repo": "Graphify-Labs/graphify",
+      "plugins": ["graphify@graphify"]
+    },
+    {
+      "id": "tokeneconomizer",
+      "marketplace": "tokeneconomizer",
+      "repo": "microsoft/TokenEconomizer",
+      "plugins": ["tokeneconomizer@tokeneconomizer"]
+    },
+    {
+      "id": "humanizer",
+      "marketplace": "humanizer",
+      "repo": "blader/humanizer",
+      "plugins": ["humanizer@humanizer"]
+    },
+    {
+      "id": "headroom",
+      "marketplace": "headroom-marketplace",
+      "repo": "headroomlabs-ai/headroom",
+      "plugins": ["headroom@headroom-marketplace", "headroom-skill@headroom-marketplace"]
+    },
+    {
+      "id": "playwright",
+      "marketplace": null,
+      "repo": null,
+      "plugins": []
+    }
+  ],
+  "excludeAlways": ["/graphify-out/", "/.playwright-cli/", "/.playwright/"]
+}
